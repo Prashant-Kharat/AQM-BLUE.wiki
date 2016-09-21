@@ -8,3 +8,5 @@
 - Successfully installed ns-3.25 on Ubuntu 12.04.
 
 - Synchronized the local repository with remote GitHub repository.  
+
+- I have added Course Instructor as a collaborator.
