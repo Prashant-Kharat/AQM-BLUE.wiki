@@ -10,3 +10,7 @@
 - Synchronized the local repository with remote GitHub repository.  
 
 - I have added Course Instructor as a collaborator.
+
+### Week 2 (September 22-28, 2016)
+
+- With the help of Course Instructor get to know how to rename and delete existing repository. 
